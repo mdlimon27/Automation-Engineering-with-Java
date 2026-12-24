@@ -49,7 +49,7 @@ public class TestCase_104 {
 		
 		//Parallel Execution:(Running the same script in 2 different browsers at the same time)
 		t.start();
-		//t.join(); //wait until first browser done
+		t.join(); //wait until first browser done
 		t1.start();
 		
 		//Sequential Execution: Running One Browser at a time in a sequence. 

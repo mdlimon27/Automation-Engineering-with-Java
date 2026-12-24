@@ -8,6 +8,7 @@ import org.openqa.selenium.edge.EdgeDriver;
 public class TestCase_101 {
 	public static void main(String[] Args) throws Throwable {
 		System.out.println("Md Shahajada Imran");
+		System.out.println("Test Case Number 101");
 		
 		Runtime.getRuntime().exec("taskkill /F /IM msedge.exe");
 		
